@@ -6,7 +6,10 @@
     "artist": "Stanley W. Reynolds",
     "url": "https://www.newyorker.com/magazine/1925/12/26",
     "image": "https://media.newyorker.com/photos/59094e4f6552fa0be682b423/master/w_1600%2Cc_limit/1925_12_26.jpg",
-    "imageAuthorized": false
+    "imageAuthorized": false,
+    "localImage": "assets/covers/1925.webp",
+    "localSource": "https://commons.wikimedia.org/wiki/File:TheNewYorker26Dec1925.jpg",
+    "localRights": "Public domain in the United States (Wikimedia Commons)"
   },
   {
     "year": 1926,
@@ -15,7 +18,10 @@
     "artist": "Rea Irvin",
     "url": "https://www.newyorker.com/magazine/1926/12/25",
     "image": "https://media.newyorker.com/photos/59094e59019dfc3494e9d147/master/w_1600%2Cc_limit/1926_12_25.jpg",
-    "imageAuthorized": false
+    "imageAuthorized": false,
+    "localImage": "assets/covers/1926.webp",
+    "localSource": "https://commons.wikimedia.org/wiki/File:TheNewYorker25Dec1926.jpg",
+    "localRights": "Public domain in the United States (Wikimedia Commons)"
   },
   {
     "year": 1927,
@@ -24,7 +30,10 @@
     "artist": "Rea Irvin",
     "url": "https://www.newyorker.com/magazine/1927/12/31",
     "image": "https://media.newyorker.com/photos/59094e651c7a8e33fb389ac5/master/w_1600%2Cc_limit/1927_12_31.jpg",
-    "imageAuthorized": false
+    "imageAuthorized": false,
+    "localImage": "assets/covers/1927.webp",
+    "localSource": "https://commons.wikimedia.org/wiki/File:TheNewYorker31Dec1927.webp",
+    "localRights": "Public domain in the United States (Wikimedia Commons)"
   },
   {
     "year": 1928,

@@ -99,7 +99,10 @@ dialog{border:none;background:var(--paper);color:var(--ink);max-height:85dvh;wid
     "artist": "Stanley W. Reynolds",
     "url": "https://www.newyorker.com/magazine/1925/12/26",
     "image": "https://media.newyorker.com/photos/59094e4f6552fa0be682b423/master/w_1600%2Cc_limit/1925_12_26.jpg",
-    "imageAuthorized": false
+    "imageAuthorized": false,
+    "localImage": "assets/covers/1925.webp",
+    "localSource": "https://commons.wikimedia.org/wiki/File:TheNewYorker26Dec1925.jpg",
+    "localRights": "Public domain in the United States (Wikimedia Commons)"
   },
   {
     "year": 1926,
@@ -108,7 +111,10 @@ dialog{border:none;background:var(--paper);color:var(--ink);max-height:85dvh;wid
     "artist": "Rea Irvin",
     "url": "https://www.newyorker.com/magazine/1926/12/25",
     "image": "https://media.newyorker.com/photos/59094e59019dfc3494e9d147/master/w_1600%2Cc_limit/1926_12_25.jpg",
-    "imageAuthorized": false
+    "imageAuthorized": false,
+    "localImage": "assets/covers/1926.webp",
+    "localSource": "https://commons.wikimedia.org/wiki/File:TheNewYorker25Dec1926.jpg",
+    "localRights": "Public domain in the United States (Wikimedia Commons)"
   },
   {
     "year": 1927,
@@ -117,7 +123,10 @@ dialog{border:none;background:var(--paper);color:var(--ink);max-height:85dvh;wid
     "artist": "Rea Irvin",
     "url": "https://www.newyorker.com/magazine/1927/12/31",
     "image": "https://media.newyorker.com/photos/59094e651c7a8e33fb389ac5/master/w_1600%2Cc_limit/1927_12_31.jpg",
-    "imageAuthorized": false
+    "imageAuthorized": false,
+    "localImage": "assets/covers/1927.webp",
+    "localSource": "https://commons.wikimedia.org/wiki/File:TheNewYorker31Dec1927.webp",
+    "localRights": "Public domain in the United States (Wikimedia Commons)"
   },
   {
     "year": 1928,
@@ -1063,7 +1072,7 @@ function syncBack(){try{if(zen||$('sheet').open)tg?.BackButton?.show();else tg?.
 function closeSheet(){if($('sheet').open)$('sheet').close();currentSheet='';syncBack()}
 function showSheet(kind){currentSheet=kind;$('sheetBody').replaceChildren();const body=$('sheetBody'),r=current();const add=(tag,txt,cls)=>{const a=document.createElement(tag);if(txt)a.textContent=txt;if(cls)a.className=cls;body.append(a);return a};const action=(txt,fn,cls)=>{const b=add('button',txt,cls);b.onclick=fn;return b};const link=(txt,url)=>{const a=add('a',txt,'source');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.onclick=e=>{if(tg?.initData){e.preventDefault();linkOut(url)}};return a};
 if(kind==='years'||kind==='favorites'){$('sheetTitle').textContent=kind==='years'?tr('Выбрать год','Select year'):tr('Избранное','Favorites');if(kind==='years'){const p=add('div',r.year,'sheet-preview'),range=add('input',null,'sheet-input');range.type='range';range.min=min;range.max=max;range.value=r.year;range.setAttribute('aria-label',tr('Выбрать год','Select year'));range.oninput=()=>{p.textContent=range.value};range.onchange=()=>{go(range.value);closeSheet()};add('p',tr('Пунктир: дата выпуска ещё уточняется.','Dashed: issue date not yet verified.'),'hint')}const grid=add('div',null,'year-grid');const set=kind==='years'?years:[...favorite].sort((a,b)=>a-b);for(const y of set){const b=document.createElement('button');b.textContent=y;b.className=(y===r.year?'current ':'')+(lookup.get(y)?.url?'':'unverified');b.onclick=()=>{go(y);closeSheet()};grid.append(b)}if(!set.length)add('p',tr('Здесь будут сохранённые выпуски.','Saved issues will appear here.'),'hint')}
-else if(kind==='info'){$('sheetTitle').textContent=String(r.year);body.className='sheet-info';add('h3',r.title||tr('Последний выпуск года','The final issue'));if(r.artist)add('p',r.artist);add('p',localDate(r.date)||tr('Дата уточняется','Date to be verified'));if(r.story)link(tr('История обложки','Cover story'),r.story);if(r.url)link(tr('Выпуск на newyorker.com','Issue on newyorker.com'),r.url);else link(tr('Официальный архив','Official archive'),'https://www.newyorker.com/archive');add('p',tr('Независимый каталог. Права на изображения принадлежат их правообладателям.','Independent catalog. Image rights belong to their respective owners.'))}
+else if(kind==='info'){$('sheetTitle').textContent=String(r.year);body.className='sheet-info';add('h3',r.title||tr('Последний выпуск года','The final issue'));if(r.artist)add('p',r.artist);add('p',localDate(r.date)||tr('Дата уточняется','Date to be verified'));if(r.story)link(tr('История обложки','Cover story'),r.story);if(r.localSource){link(tr('Источник изображения','Image source'),r.localSource);if(r.localRights)add('p',tr('Общественное достояние в США (Wikimedia Commons).','Public domain in the United States (Wikimedia Commons).'));}if(r.url)link(tr('Выпуск на newyorker.com','Issue on newyorker.com'),r.url);else link(tr('Официальный архив','Official archive'),'https://www.newyorker.com/archive');add('p',tr('Независимый каталог. Права на изображения принадлежат их правообладателям.','Independent catalog. Image rights belong to their respective owners.'))}
 else if(kind==='menu'){$('sheetTitle').textContent=tr('Настройки','Settings');const row=(label,choices,value,fn)=>{const el=add('div',null,'menu-row');const span=document.createElement('span');span.textContent=label;el.append(span);const group=document.createElement('div');group.className='choice';for(const [v,txt] of choices){const b=document.createElement('button');b.textContent=txt;b.classList.toggle('selected',value===v);b.onclick=()=>{fn(v);showSheet('menu')};group.append(b)}el.append(group)};row(tr('Тема','Theme'),[['auto',tr('Авто','Auto')],['light',tr('Светлая','Light')],['dark',tr('Тёмная','Dark')]],theme,v=>{theme=v;storage.set('theme',v);themeApply()});row(tr('Язык','Language'),[['ru','RU'],['en','EN']],lang,v=>{lang=v;storage.set('lang',v);setLocale();render()});row(tr('Внешний резерв','External fallback'),[[false,tr('Выкл','Off')],[true,tr('Вкл','On')]],preview,v=>{preview=v;storage.set('preview',v);render()});add('p',tr('Обложки на GitHub: ','Covers on GitHub: ')+catalog.filter(x=>x.localImage).length+' / '+catalog.length,'hint');add('p',tr('Внешний резерв используется только при отсутствии локального файла или ошибке загрузки.','External fallback is used only when a local file is missing or fails to load.'),'hint');action(tr('Избранное','Favorites')+' ('+favorite.size+')',()=>showSheet('favorites'),'source');action(tr('Случайный выпуск','Random issue'),()=>{const others=catalog.filter(x=>x.url&&x.year!==r.year);if(others.length)go(others[Math.floor(Math.random()*others.length)].year);closeSheet()},'source');add('p',tr('Независимый проект, не связанный с The New Yorker.','Independent project, not affiliated with The New Yorker.'),'hint')}
 if(kind!=='info')body.className='';if(!$('sheet').open)$('sheet').showModal();$('sheet').scrollTop=0;syncBack()}
 $('calendar').onclick=$('year').onclick=()=>showSheet('years');$('menu').onclick=()=>showSheet('menu');$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('info').onclick=$('metadata').onclick=()=>showSheet('info');$('issueSource').onclick=e=>{e.stopPropagation();if(tg?.initData){e.preventDefault();linkOut(e.currentTarget.href)}};$('closeSheet').onclick=closeSheet;$('sheet').addEventListener('close',()=>{currentSheet='';syncBack()});$('sheet').addEventListener('click',e=>{if(e.target===$('sheet')){const r=$('sheet').getBoundingClientRect();if(e.clientY<r.top||e.clientX<r.left||e.clientX>r.right)closeSheet()}});$('favorite').onclick=()=>{const y=current().year;favorite.has(y)?favorite.delete(y):favorite.add(y);storage.set('favorites',[...favorite]);updateFavorite();haptic()};$('timeline').oninput=e=>go(e.target.value,false);
