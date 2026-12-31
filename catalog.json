@@ -1,0 +1,931 @@
+[
+  {
+    "year": 1925,
+    "date": "December 26, 1925",
+    "title": "December 26, 1925",
+    "artist": "Stanley W. Reynolds",
+    "url": "https://www.newyorker.com/magazine/1925/12/26",
+    "image": "https://media.newyorker.com/photos/59094e4f6552fa0be682b423/master/w_1600%2Cc_limit/1925_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1926,
+    "date": "December 25, 1926",
+    "title": "December 25, 1926",
+    "artist": "Rea Irvin",
+    "url": "https://www.newyorker.com/magazine/1926/12/25",
+    "image": "https://media.newyorker.com/photos/59094e59019dfc3494e9d147/master/w_1600%2Cc_limit/1926_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1927,
+    "date": "December 31, 1927",
+    "title": "December 31, 1927",
+    "artist": "Rea Irvin",
+    "url": "https://www.newyorker.com/magazine/1927/12/31",
+    "image": "https://media.newyorker.com/photos/59094e651c7a8e33fb389ac5/master/w_1600%2Cc_limit/1927_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1928,
+    "date": "December 29, 1928",
+    "title": "December 29, 1928",
+    "artist": "Rea Irvin",
+    "url": "https://www.newyorker.com/magazine/1928/12/29",
+    "image": "https://media.newyorker.com/photos/59094e6f1c7a8e33fb389ad6/master/w_1600%2Cc_limit/1928_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1929,
+    "date": "December 28, 1929",
+    "title": "December 28, 1929",
+    "artist": "Peter Arno",
+    "url": "https://www.newyorker.com/magazine/1929/12/28",
+    "image": "https://media.newyorker.com/photos/59094e781c7a8e33fb389aea/master/w_1600%2Cc_limit/1929_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1930,
+    "date": "December 27, 1930",
+    "title": "December 27, 1930",
+    "artist": "Rea Irvin",
+    "url": "https://www.newyorker.com/magazine/1930/12/27",
+    "image": "https://media.newyorker.com/photos/59094e7cc14b3c606c103047/master/w_1600%2Cc_limit/1930_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1931,
+    "date": "December 26, 1931",
+    "title": "December 26, 1931",
+    "artist": "Madeline S. Pereny",
+    "url": "https://www.newyorker.com/magazine/1931/12/26",
+    "image": "https://media.newyorker.com/photos/59094e86c14b3c606c103054/master/w_1600%2Cc_limit/1931_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1932,
+    "date": "December 31, 1932",
+    "title": "December 31, 1932",
+    "artist": "Harry Brown",
+    "url": "https://www.newyorker.com/magazine/1932/12/31",
+    "image": "https://media.newyorker.com/photos/59094e911c7a8e33fb389b1d/master/w_1600%2Cc_limit/1932_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1933,
+    "date": "December 30, 1933",
+    "title": "December 30, 1933",
+    "artist": "Rea Irvin",
+    "url": "https://www.newyorker.com/magazine/1933/12/30",
+    "image": "https://media.newyorker.com/photos/59094e9aebe912338a372042/master/w_1600%2Cc_limit/1933_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1934,
+    "date": "December 29, 1934",
+    "title": "December 29, 1934",
+    "artist": "S. Liam Dunne",
+    "url": "https://www.newyorker.com/magazine/1934/12/29",
+    "image": "https://media.newyorker.com/photos/59094e9d019dfc3494e9d1d9/master/w_1600%2Cc_limit/1934_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1935,
+    "date": "December 28, 1935",
+    "title": "December 28, 1935",
+    "artist": "William Cotton",
+    "url": "https://www.newyorker.com/magazine/1935/12/28",
+    "image": "https://media.newyorker.com/photos/59094ea8019dfc3494e9d1ef/master/w_1600%2Cc_limit/1935_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1936,
+    "date": "December 26, 1936",
+    "title": "December 26, 1936",
+    "artist": "Perry Barlow",
+    "url": "https://www.newyorker.com/magazine/1936/12/26",
+    "image": "https://media.newyorker.com/photos/59094eb36552fa0be682b4fd/master/w_1600%2Cc_limit/1936_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1937,
+    "date": "December 25, 1937",
+    "title": "December 25, 1937",
+    "artist": "Rea Irvin",
+    "url": "https://www.newyorker.com/magazine/1937/12/25",
+    "image": "https://media.newyorker.com/photos/59094ebd1c7a8e33fb389b6a/master/w_1600%2Cc_limit/1937_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1938,
+    "date": "December 31, 1938",
+    "title": "December 31, 1938",
+    "artist": "Rea Irvin",
+    "url": "https://www.newyorker.com/magazine/1938/12/31",
+    "image": "https://media.newyorker.com/photos/59094ec76552fa0be682b523/master/w_1600%2Cc_limit/1938_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1939,
+    "date": "December 30, 1939",
+    "title": "December 30, 1939",
+    "artist": "Charles Addams",
+    "url": "https://www.newyorker.com/magazine/1939/12/30",
+    "image": "https://media.newyorker.com/photos/59094ecb2179605b11ad2808/master/w_1600%2Cc_limit/1939_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1940,
+    "date": "December 28, 1940",
+    "title": "December 28, 1940",
+    "artist": "Perry Barlow",
+    "url": "https://www.newyorker.com/magazine/1940/12/28",
+    "image": "https://media.newyorker.com/photos/59094ed41c7a8e33fb389b96/master/w_1600%2Cc_limit/1940_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1941,
+    "date": "December 27, 1941",
+    "title": "December 27, 1941",
+    "artist": "Rea Irvin",
+    "url": "https://www.newyorker.com/magazine/1941/12/27",
+    "image": "https://media.newyorker.com/photos/59094edfc14b3c606c10310e/master/w_1600%2Cc_limit/1941_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1942,
+    "date": "December 26, 1942",
+    "title": "December 26, 1942",
+    "artist": "Peter Arno",
+    "url": "https://www.newyorker.com/magazine/1942/12/26",
+    "image": "https://media.newyorker.com/photos/59094ee81c7a8e33fb389bb9/master/w_1600%2Cc_limit/1942_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1943,
+    "date": "December 25, 1943",
+    "title": "December 25, 1943",
+    "artist": "Ilonka Karasz",
+    "url": "https://www.newyorker.com/magazine/1943/12/25",
+    "image": "https://media.newyorker.com/photos/59094ef26552fa0be682b573/master/w_1600%2Cc_limit/1943_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1944,
+    "date": "December 30, 1944",
+    "title": "December 30, 1944",
+    "artist": "Constantin Aladjalov",
+    "url": "https://www.newyorker.com/magazine/1944/12/30",
+    "image": "https://media.newyorker.com/photos/59094ef61c7a8e33fb389bd4/master/w_1600%2Cc_limit/1944_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1945,
+    "date": "December 29, 1945",
+    "title": "December 29, 1945",
+    "artist": "Ilonka Karasz",
+    "url": "https://www.newyorker.com/magazine/1945/12/29",
+    "image": "https://media.newyorker.com/photos/59094f00019dfc3494e9d2a3/master/w_1600%2Cc_limit/1945_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1946,
+    "date": "December 28, 1946",
+    "title": "December 28, 1946",
+    "artist": "Victor De Pauw",
+    "url": "https://www.newyorker.com/magazine/1946/12/28",
+    "image": "https://media.newyorker.com/photos/59094f09019dfc3494e9d2b7/master/w_1600%2Cc_limit/1946_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1947,
+    "date": "December 27, 1947",
+    "title": "December 27, 1947",
+    "artist": "Garrett Price",
+    "url": "https://www.newyorker.com/magazine/1947/12/27",
+    "image": "https://media.newyorker.com/photos/59094f152179605b11ad28b6/master/w_1600%2Cc_limit/1947_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1948,
+    "date": "December 25, 1948",
+    "title": "December 25, 1948",
+    "artist": "Peter Arno",
+    "url": "https://www.newyorker.com/magazine/1948/12/25",
+    "image": "https://media.newyorker.com/photos/59094f19019dfc3494e9d2df/master/w_1600%2Cc_limit/1948_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1949,
+    "date": "December 31, 1949",
+    "title": "December 31, 1949",
+    "artist": "Mary Petty",
+    "url": "https://www.newyorker.com/magazine/1949/12/31",
+    "image": "https://media.newyorker.com/photos/59094f236552fa0be682b5d9/master/w_1600%2Cc_limit/1949_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1950,
+    "date": "December 30, 1950",
+    "title": "December 30, 1950",
+    "artist": "Abe Birnbaum",
+    "url": "https://www.newyorker.com/magazine/1950/12/30",
+    "image": "https://media.newyorker.com/photos/59094f2d1c7a8e33fb389c36/master/w_1600%2Cc_limit/1950_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1951,
+    "date": "December 29, 1951",
+    "title": "December 29, 1951",
+    "artist": "Peter Arno",
+    "url": "https://www.newyorker.com/magazine/1951/12/29",
+    "image": "https://media.newyorker.com/photos/59094f38ebe912338a372169/master/w_1600%2Cc_limit/1951_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1952,
+    "date": "December 27, 1952",
+    "title": "December 27, 1952",
+    "artist": "Edna Eicke",
+    "url": "https://www.newyorker.com/magazine/1952/12/27",
+    "image": "https://media.newyorker.com/photos/59094f426552fa0be682b605/master/w_1600%2Cc_limit/1952_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1953,
+    "date": "December 26, 1953",
+    "title": "December 26, 1953",
+    "artist": "Ilonka Karasz",
+    "url": "https://www.newyorker.com/magazine/1953/12/26",
+    "image": "https://media.newyorker.com/photos/59094f486552fa0be682b617/master/w_1600%2Cc_limit/1953_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1954,
+    "date": "December 25, 1954",
+    "title": "December 25, 1954",
+    "artist": "Garrett Price",
+    "url": "https://www.newyorker.com/magazine/1954/12/25",
+    "image": "https://media.newyorker.com/photos/59094f52c14b3c606c1031e1/master/w_1600%2Cc_limit/1954_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1955,
+    "date": "December 31, 1955",
+    "title": "December 31, 1955",
+    "artist": "Leonard Dove",
+    "url": "https://www.newyorker.com/magazine/1955/12/31",
+    "image": "https://media.newyorker.com/photos/59094f5debe912338a3721ba/master/w_1600%2Cc_limit/1955_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1956,
+    "date": "December 29, 1956",
+    "title": "December 29, 1956",
+    "artist": "Perry Barlow",
+    "url": "https://www.newyorker.com/magazine/1956/12/29",
+    "image": "https://media.newyorker.com/photos/59094f691c7a8e33fb389c9e/master/w_1600%2Cc_limit/1956_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1957,
+    "date": "December 28, 1957",
+    "title": "December 28, 1957",
+    "artist": "Ilonka Karasz",
+    "url": "https://www.newyorker.com/magazine/1957/12/28",
+    "image": "https://media.newyorker.com/photos/59094f6b019dfc3494e9d384/master/w_1600%2Cc_limit/1957_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1958,
+    "date": "December 27, 1958",
+    "title": "December 27, 1958",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1958/12/27",
+    "image": "https://media.newyorker.com/photos/59094f75ebe912338a3721ea/master/w_1600%2Cc_limit/1958_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1959,
+    "date": "December 26, 1959",
+    "title": "December 26, 1959",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1959/12/26",
+    "image": "https://media.newyorker.com/photos/59094f802179605b11ad2978/master/w_1600%2Cc_limit/1959_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1960,
+    "date": "December 31, 1960",
+    "title": "December 31, 1960",
+    "artist": "Charles Addams",
+    "url": "https://www.newyorker.com/magazine/1960/12/31",
+    "image": "https://media.newyorker.com/photos/59094f8bebe912338a372206/master/w_1600%2Cc_limit/1960_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1961,
+    "date": "December 30, 1961",
+    "title": "December 30, 1961",
+    "artist": "Beatrice Szanton",
+    "url": "https://www.newyorker.com/magazine/1961/12/30",
+    "image": "https://media.newyorker.com/photos/59094f94c14b3c606c103248/master/w_1600%2Cc_limit/1961_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1962,
+    "date": "December 29, 1962",
+    "title": "December 29, 1962",
+    "artist": "Donald Higgins",
+    "url": "https://www.newyorker.com/magazine/1962/12/29",
+    "image": "https://media.newyorker.com/photos/59094f9a2179605b11ad29bc/master/w_1600%2Cc_limit/1962_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1963,
+    "date": "December 28, 1963",
+    "title": "December 28, 1963",
+    "artist": "Garrett Price",
+    "url": "https://www.newyorker.com/magazine/1963/12/28",
+    "image": "https://media.newyorker.com/photos/59094fa46552fa0be682b6d5/master/w_1600%2Cc_limit/1963_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1964,
+    "date": "December 26, 1964",
+    "title": "December 26, 1964",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1964/12/26",
+    "image": "https://media.newyorker.com/photos/59094fae2179605b11ad29f0/master/w_1600%2Cc_limit/1964_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1965,
+    "date": "December 25, 1965",
+    "title": "December 25, 1965",
+    "artist": "George Price",
+    "url": "https://www.newyorker.com/magazine/1965/12/25",
+    "image": "https://media.newyorker.com/photos/59094fb91c7a8e33fb389d4c/master/w_1600%2Cc_limit/1965_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1966,
+    "date": "December 31, 1966",
+    "title": "December 31, 1966",
+    "artist": "Charles D. Saxon",
+    "url": "https://www.newyorker.com/magazine/1966/12/31",
+    "image": "https://media.newyorker.com/photos/59094fbcc14b3c606c103284/master/w_1600%2Cc_limit/1966_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1967,
+    "date": "December 30, 1967",
+    "title": "December 30, 1967",
+    "artist": "Peter Arno",
+    "url": "https://www.newyorker.com/magazine/1967/12/30",
+    "image": "https://media.newyorker.com/photos/59094fc6c14b3c606c10329e/master/w_1600%2Cc_limit/1967_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1968,
+    "date": "December 28, 1968",
+    "title": "December 28, 1968",
+    "artist": "André François",
+    "url": "https://www.newyorker.com/magazine/1968/12/28",
+    "image": "https://media.newyorker.com/photos/59094fcfebe912338a372284/master/w_1600%2Cc_limit/1968_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1969,
+    "date": "December 27, 1969",
+    "title": "December 27, 1969",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1969/12/27",
+    "image": "https://media.newyorker.com/photos/59094fd92179605b11ad2a45/master/w_1600%2Cc_limit/1969_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1970,
+    "date": "December 26, 1970",
+    "title": "December 26, 1970",
+    "artist": "Charles E. Martin",
+    "url": "https://www.newyorker.com/magazine/1970/12/26",
+    "image": "https://media.newyorker.com/photos/59094fe3ebe912338a3722a6/master/w_1600%2Cc_limit/1970_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1971,
+    "date": "December 25, 1971",
+    "title": "December 25, 1971",
+    "artist": "Ronald Searle",
+    "url": "https://www.newyorker.com/magazine/1971/12/25",
+    "image": "https://media.newyorker.com/photos/59094fe8019dfc3494e9d47d/master/w_1600%2Cc_limit/1971_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1972,
+    "date": "December 30, 1972",
+    "title": "December 30, 1972",
+    "artist": "Charles E. Martin",
+    "url": "https://www.newyorker.com/magazine/1972/12/30",
+    "image": "https://media.newyorker.com/photos/59094ff3ebe912338a3722ce/master/w_1600%2Cc_limit/1972_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1973,
+    "date": "December 31, 1973",
+    "title": "December 31, 1973",
+    "artist": "Lee Lorenz",
+    "url": "https://www.newyorker.com/magazine/1973/12/31",
+    "image": "https://media.newyorker.com/photos/59094ffd2179605b11ad2a98/master/w_1600%2Cc_limit/1973_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1974,
+    "date": "December 30, 1974",
+    "title": "December 30, 1974",
+    "artist": "André François",
+    "url": "https://www.newyorker.com/magazine/1974/12/30",
+    "image": "https://media.newyorker.com/photos/590950061c7a8e33fb389dda/master/w_1600%2Cc_limit/1974_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1975,
+    "date": "December 29, 1975",
+    "title": "December 29, 1975",
+    "artist": "Eugène Mihaesco",
+    "url": "https://www.newyorker.com/magazine/1975/12/29",
+    "image": "https://media.newyorker.com/photos/5909503febe912338a372310/master/w_1600%2Cc_limit/1975_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1976,
+    "date": "December 27, 1976",
+    "title": "December 27, 1976",
+    "artist": "Eugène Mihaesco",
+    "url": "https://www.newyorker.com/magazine/1976/12/27",
+    "image": "https://media.newyorker.com/photos/590950506552fa0be682b7fb/master/w_1600%2Cc_limit/1976_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1977,
+    "date": "December 26, 1977",
+    "title": "December 26, 1977",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1977/12/26",
+    "image": "https://media.newyorker.com/photos/5909503e1c7a8e33fb389df2/master/w_1600%2Cc_limit/1977_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1978,
+    "date": "December 25, 1978",
+    "title": "December 25, 1978",
+    "artist": "André François",
+    "url": "https://www.newyorker.com/magazine/1978/12/25",
+    "image": "https://media.newyorker.com/photos/5909503f6552fa0be682b7c5/master/w_1600%2Cc_limit/1978_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1979,
+    "date": "December 31, 1979",
+    "title": "December 31, 1979",
+    "artist": "Edward Koren",
+    "url": "https://www.newyorker.com/magazine/1979/12/31",
+    "image": "https://media.newyorker.com/photos/590950412179605b11ad2acf/master/w_1600%2Cc_limit/1979_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1980,
+    "date": "December 29, 1980",
+    "title": "December 29, 1980",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1980/12/29",
+    "image": "https://media.newyorker.com/photos/590950552179605b11ad2b22/master/w_1600%2Cc_limit/1980_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1981,
+    "date": "December 28, 1981",
+    "title": "December 28, 1981",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1981/12/28",
+    "image": "https://media.newyorker.com/photos/59095057019dfc3494e9d53f/master/w_1600%2Cc_limit/1981_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1982,
+    "date": "December 27, 1982",
+    "title": "December 27, 1982",
+    "artist": "Jenni Oliver",
+    "url": "https://www.newyorker.com/magazine/1982/12/27",
+    "image": "https://media.newyorker.com/photos/59095059ebe912338a372382/master/w_1600%2Cc_limit/1982_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1983,
+    "date": "December 26, 1983",
+    "title": "December 26, 1983",
+    "artist": "Jenni Oliver",
+    "url": "https://www.newyorker.com/magazine/1983/12/26",
+    "image": "https://media.newyorker.com/photos/5909505d019dfc3494e9d553/master/w_1600%2Cc_limit/1983_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1984,
+    "date": "December 31, 1984",
+    "title": "December 31, 1984",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1984/12/31",
+    "image": "https://media.newyorker.com/photos/5909505f2179605b11ad2b4e/master/w_1600%2Cc_limit/1984_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1985,
+    "date": "December 30, 1985",
+    "title": "December 30, 1985",
+    "artist": "Charles Addams",
+    "url": "https://www.newyorker.com/magazine/1985/12/30",
+    "image": "https://media.newyorker.com/photos/590950732179605b11ad2ba2/master/w_1600%2Cc_limit/1985_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1986,
+    "date": "December 29, 1986",
+    "title": "December 29, 1986",
+    "artist": "William Steig",
+    "url": "https://www.newyorker.com/magazine/1986/12/29",
+    "image": "https://media.newyorker.com/photos/590950732179605b11ad2ba1/master/w_1600%2Cc_limit/1986_12_29.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1987,
+    "date": "December 28, 1987",
+    "title": "December 28, 1987",
+    "artist": "Lonni Sue Johnson",
+    "url": "https://www.newyorker.com/magazine/1987/12/28",
+    "image": "https://media.newyorker.com/photos/590950762179605b11ad2bae/master/w_1600%2Cc_limit/1987_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1988,
+    "date": "December 26, 1988",
+    "title": "December 26, 1988",
+    "artist": "Merle Nacht",
+    "url": "https://www.newyorker.com/magazine/1988/12/26",
+    "image": "https://media.newyorker.com/photos/59095066c14b3c606c1033c8/master/w_1600%2Cc_limit/1988_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1989,
+    "date": "December 25, 1989",
+    "title": "December 25, 1989",
+    "artist": "Ronald Searle",
+    "url": "https://www.newyorker.com/magazine/1989/12/25",
+    "image": "https://media.newyorker.com/photos/59095068c14b3c606c1033d2/master/w_1600%2Cc_limit/1989_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1990,
+    "date": "December 31, 1990",
+    "title": "December 31, 1990",
+    "artist": "J. J. Sempé",
+    "url": "https://www.newyorker.com/magazine/1990/12/31",
+    "image": "https://media.newyorker.com/photos/5909507cc14b3c606c103422/master/w_1600%2Cc_limit/1990_12_31.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1991,
+    "date": "December 30, 1991",
+    "title": "December 30, 1991",
+    "artist": "Lee Lorenz",
+    "url": "https://www.newyorker.com/magazine/1991/12/30",
+    "image": "https://media.newyorker.com/photos/5909507e2179605b11ad2bcd/master/w_1600%2Cc_limit/1991_12_30.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1992,
+    "date": "December 28, 1992 & January 4, 1993",
+    "title": "December 28, 1992 & January 4, 1993",
+    "artist": "Robert Risko",
+    "url": "https://www.newyorker.com/magazine/1992/12/28",
+    "image": "https://media.newyorker.com/photos/59095080c14b3c606c103433/master/w_1600%2Cc_limit/1992_12_28.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1993,
+    "date": "December 27, 1993 & January 3, 1994",
+    "title": "Happy New Year",
+    "artist": "Richard McGuire",
+    "url": "https://www.newyorker.com/magazine/1993/12/27",
+    "image": "https://media.newyorker.com/photos/59095081c14b3c606c103436/master/w_1600%2Cc_limit/1993_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1994,
+    "date": "December 26, 1994 & January 2, 1995",
+    "title": "Happy New Year",
+    "artist": "Bob Zoell (HA)",
+    "url": "https://www.newyorker.com/magazine/1994/12/26",
+    "image": "https://media.newyorker.com/photos/590950816552fa0be682b8d1/master/w_1600%2Cc_limit/1994_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1995,
+    "date": "December 25, 1995 & January 1, 1996",
+    "title": "The Writing Life",
+    "artist": "Owen Smith",
+    "url": "https://www.newyorker.com/magazine/1995/12/25",
+    "image": "https://media.newyorker.com/photos/59095091c14b3c606c103476/master/w_1600%2Cc_limit/1995_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1996,
+    "date": "December 23 & 30, 1996",
+    "title": "Bedside Stories",
+    "artist": "Owen Smith",
+    "url": "https://www.newyorker.com/magazine/1996/12/23",
+    "image": "https://media.newyorker.com/photos/5909508eebe912338a372440/master/w_1600%2Cc_limit/1996_12_23.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1997,
+    "date": "December 22 & 29, 1997",
+    "title": "A Creature Was Stirring",
+    "artist": "Owen Smith",
+    "url": "https://www.newyorker.com/magazine/1997/12/22",
+    "image": "https://media.newyorker.com/photos/5909509febe912338a372490/master/w_1600%2Cc_limit/1997_12_22.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1998,
+    "date": "December 21, 1998",
+    "title": "Christmas Decorations",
+    "artist": "Benoît van Innis",
+    "url": "https://www.newyorker.com/magazine/1998/12/21",
+    "image": "https://media.newyorker.com/photos/5909509c6552fa0be682b947/master/w_1600%2Cc_limit/1998_12_21.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 1999,
+    "date": "December 27, 1999 & January 3, 2000",
+    "title": "Nighthawks New Year",
+    "artist": "Owen Smith",
+    "url": "https://www.newyorker.com/magazine/1999/12/27",
+    "image": "https://media.newyorker.com/photos/5909509bc14b3c606c10349a/master/w_1600%2Cc_limit/1999_12_27.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2000,
+    "date": "December 25, 2000 & January 1, 2001",
+    "title": "Reading and Riding",
+    "artist": "Bruce McCall",
+    "url": "https://www.newyorker.com/magazine/2000/12/25",
+    "image": "https://media.newyorker.com/photos/590950a8019dfc3494e9d672/master/w_1600%2Cc_limit/2000_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2001,
+    "date": "December 24 & 31, 2001",
+    "title": "Twas the Night After Christmas",
+    "artist": "William Joyce",
+    "url": "https://www.newyorker.com/magazine/2001/12/24",
+    "image": "https://media.newyorker.com/photos/590950a62179605b11ad2c70/master/w_1600%2Cc_limit/2001_12_24.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2002,
+    "date": "December 23 & 30, 2002",
+    "title": "Evolving Story",
+    "artist": "Barry Blitt",
+    "url": "https://www.newyorker.com/magazine/2002/12/23",
+    "image": "https://media.newyorker.com/photos/590950a52179605b11ad2c67/master/w_1600%2Cc_limit/2002_12_23.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2003,
+    "date": "December 22 & 29, 2003",
+    "title": "Winter Tails",
+    "artist": "Philippe Petit-Roulet",
+    "url": "https://www.newyorker.com/magazine/2003/12/22",
+    "image": "https://media.newyorker.com/photos/590950b51c7a8e33fb389ff3/master/w_1600%2Cc_limit/2003_12_22.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2004,
+    "date": "December 20 & 27, 2004",
+    "title": "Winter Page-Turners",
+    "artist": "Greg Clarke",
+    "url": "https://www.newyorker.com/magazine/2004/12/20",
+    "image": "https://media.newyorker.com/photos/590950b11c7a8e33fb389fe6/master/w_1600%2Cc_limit/2004_12_20.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2005,
+    "date": "December 26, 2005 & January 2, 2006",
+    "title": "Around the World",
+    "artist": "Adrian Tomine",
+    "url": "https://www.newyorker.com/magazine/2005/12/26",
+    "image": "https://media.newyorker.com/photos/590950b22179605b11ad2ca7/master/w_1600%2Cc_limit/2005_12_26.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2006,
+    "date": "December 25, 2006",
+    "title": "To a New Beginning",
+    "artist": "Owen Smith",
+    "url": "https://www.newyorker.com/magazine/2006/12/25",
+    "image": "https://media.newyorker.com/photos/590950c1ebe912338a372512/master/w_1600%2Cc_limit/2006_12_25.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2007,
+    "date": "December 24 & 31, 2007",
+    "title": "Urban Landscape",
+    "artist": "Kim DeMarco",
+    "url": "https://www.newyorker.com/magazine/2007/12/24",
+    "image": "https://media.newyorker.com/photos/590950c52179605b11ad2cf4/master/w_1600%2Cc_limit/2007_12_24.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2008,
+    "date": "December 22 & 29, 2008",
+    "title": "Minimalist Christmas",
+    "artist": "Bob Staake",
+    "url": "https://www.newyorker.com/magazine/2008/12/22",
+    "image": "https://media.newyorker.com/photos/590950c3ebe912338a372518/master/w_1600%2Cc_limit/2008_12_22.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2009,
+    "date": "December 21 & 28, 2009",
+    "title": "New Worlds",
+    "artist": "Javier Mariscal",
+    "url": "https://www.newyorker.com/magazine/2009/12/21",
+    "image": "https://media.newyorker.com/photos/590950c72179605b11ad2cfc/master/w_1600%2Cc_limit/2009_12_21.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2010,
+    "date": "December 20 & 27, 2010",
+    "title": "One Small Step at a Time",
+    "artist": "Christoph Niemann",
+    "url": "https://www.newyorker.com/magazine/2010/12/20",
+    "image": "https://media.newyorker.com/photos/590950c91c7a8e33fb38a04a/master/w_1600%2Cc_limit/2010_12_20.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2011,
+    "date": "December 19 & 26, 2011",
+    "title": "Apparition",
+    "artist": "Eric Drooker",
+    "url": "https://www.newyorker.com/magazine/2011/12/19",
+    "image": "https://media.newyorker.com/photos/590950d9ebe912338a372574/master/w_1600%2Cc_limit/2011_12_19.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2012,
+    "date": "December 24 & 31, 2012",
+    "title": "Top of the World",
+    "artist": "Frank Viva",
+    "url": "https://www.newyorker.com/magazine/2012/12/24",
+    "image": "https://media.newyorker.com/photos/590950d7019dfc3494e9d740/master/w_1600%2Cc_limit/2012_12_24.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2013,
+    "date": "December 23 & 30, 2013",
+    "title": "Snow Angel",
+    "artist": "Barry Blitt",
+    "url": "https://www.newyorker.com/magazine/2013/12/23",
+    "image": "https://media.newyorker.com/photos/590950d12179605b11ad2d22/master/w_1600%2Cc_limit/2013_12_23.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2014,
+    "date": "December 22 & 29, 2014",
+    "title": "Doggone, It’s That Time of Year Again!",
+    "artist": "George Booth",
+    "url": "https://www.newyorker.com/magazine/2014/12/22",
+    "image": "https://media.newyorker.com/photos/59095ffc6552fa0be682e1cb/master/w_1600%2Cc_limit/2014_12_22.jpg",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2015,
+    "date": "December 21 & 28, 2015",
+    "title": "Holiday Spirit",
+    "artist": "George Booth",
+    "url": "https://www.newyorker.com/magazine/2015/12/21",
+    "image": "https://media.newyorker.com/photos/590972e32179605b11ad7d64/master/w_2560%2Cc_limit/CoverStory-Booth-Holiday-Spirit.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/culture-desk/cover-story-2015-12-21"
+  },
+  {
+    "year": 2016,
+    "date": "December 19 & 26, 2016",
+    "title": "Yule Dog",
+    "artist": "Ana Juan",
+    "url": "https://www.newyorker.com/magazine/2016/12/19",
+    "image": "https://media.newyorker.com/photos/59097c6a1c7a8e33fb3903c0/master/w_1600%2Cc_limit/cover_161219.png",
+    "imageAuthorized": false
+  },
+  {
+    "year": 2017,
+    "date": "December 18 & 25, 2017",
+    "title": "A Christmas Carol",
+    "artist": "Barry Blitt",
+    "url": "https://www.newyorker.com/magazine/2017/12/18",
+    "image": "https://media.newyorker.com/photos/5a2878803f8ec91405e4a0b3/master/w_2560%2Cc_limit/CVN_TNY_12_18_17RGB.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2017-12-18"
+  },
+  {
+    "year": 2018,
+    "date": "December 24 & 31, 2018",
+    "title": "Elementary",
+    "artist": "Barry Blitt",
+    "url": "https://www.newyorker.com/magazine/2018/12/24",
+    "image": "https://media.newyorker.com/photos/5c12c86b2eb5b760bfa5e870/master/w_2560%2Cc_limit/CoverStory-STORY_blitt_mueller.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2018-12-24"
+  },
+  {
+    "year": 2019,
+    "date": "December 30, 2019",
+    "title": "Get the Picture",
+    "artist": "R. Sikoryak",
+    "url": "https://www.newyorker.com/magazine/2019/12/30",
+    "image": "https://media.newyorker.com/photos/5df7d364f6771b0009ecc55e/master/w_2560%2Cc_limit/CoverStory-story_sikoryak_cartoon.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2019-12-30"
+  },
+  {
+    "year": 2020,
+    "date": "December 28, 2020",
+    "title": "In with the New",
+    "artist": "Harry Bliss",
+    "url": "https://www.newyorker.com/magazine/2020/12/28",
+    "image": "https://media.newyorker.com/photos/5fdd1e40c24b05dba825e0ab/master/w_2560%2Cc_limit/cover-STORYimage-bliss_promo.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2020-12-28"
+  },
+  {
+    "year": 2021,
+    "date": "December 27, 2021",
+    "title": "Give Us a Clue",
+    "artist": "Christoph Niemann",
+    "url": "https://www.newyorker.com/magazine/2021/12/27",
+    "image": "https://media.newyorker.com/photos/61bccf87236c43455c1244a6/master/w_2560%2Cc_limit/cover-STORYimage-niemann-puzzles.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2021-12-27"
+  },
+  {
+    "year": 2022,
+    "date": "December 26, 2022",
+    "title": "Ups and Downs",
+    "artist": "Chris Ware",
+    "url": "https://www.newyorker.com/magazine/2022/12/26",
+    "image": "https://media.newyorker.com/photos/63976881c15e2521bb42b8c9/master/w_800%2Cc_limit/Ware_UpsandDowns_Cartoons%26Puzzles.gif?format=original",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2022-12-26"
+  },
+  {
+    "year": 2023,
+    "date": "December 25, 2023",
+    "title": "The Flip Side",
+    "artist": "Edward Steed",
+    "url": "https://www.newyorker.com/magazine/2023/12/25",
+    "image": "https://media.newyorker.com/photos/657b2d932d5a560272752da1/master/w_2560%2Cc_limit/CoverStory-STORY_steed_cartoons_puzzles.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2023-12-25"
+  },
+  {
+    "year": 2024,
+    "date": "December 30, 2024 & January 6, 2025",
+    "title": "Midnight Moments",
+    "artist": "Diana Ejaita",
+    "url": "https://www.newyorker.com/magazine/2024/12/30",
+    "image": "https://media.newyorker.com/photos/67643c2298ceff6820ba1b0d/master/w_2560%2Cc_limit/CoverStory-beaton_ejaita_celebrations.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2024-12-30"
+  },
+  {
+    "year": 2025,
+    "date": "December 29, 2025 & January 5, 2026",
+    "title": "Goodbye to All That",
+    "artist": "Lorenzo Mattotti",
+    "url": "https://www.newyorker.com/magazine/2025/12/29",
+    "image": "https://media.newyorker.com/photos/693b4471b8947897d23eba86/master/w_2560%2Cc_limit/CoverStory-mattottidancing.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2025-12-29"
+  },
+  {
+    "year": 2026,
+    "date": "December 28, 2026",
+    "title": "Intelligent Life",
+    "artist": "Sergio García Sánchez & Lola Moral",
+    "url": "https://www.newyorker.com/magazine/2026/12/28",
+    "image": "https://media.newyorker.com/photos/6b22ae1c1fabe1df50313d27/master/w_2560%2Cc_limit/CoverStory-STORY_garcia-sanchez-cartoon.jpg",
+    "imageAuthorized": false,
+    "story": "https://www.newyorker.com/culture/cover-story/cover-story-2026-12-28"
+  }
+]
