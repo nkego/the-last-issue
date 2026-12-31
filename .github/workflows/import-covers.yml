@@ -1,40 +1,22 @@
-name: Import authorized covers
+# One-time import completed. No write permission remains.
+name: Validate local cover collection
 on:
   workflow_dispatch:
-    inputs:
-      authorized:
-        description: "I confirm permission to retrieve and publish the remaining cover images"
-        required: true
-        type: boolean
-        default: false
 permissions:
-  contents: write
-concurrency:
-  group: authorized-cover-import
-  cancel-in-progress: false
+  contents: read
 jobs:
-  import:
-    if: ${{ inputs.authorized }}
+  validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
-      - name: Prepare image converter
+      - name: Check that all 102 local files exist
         run: |
-          python3 -m venv .venv
-          .venv/bin/pip install --disable-pip-version-check Pillow==12.3.0
-      - name: Import authorized files
-        run: .venv/bin/python download_covers.py --confirm-authorized --jobs 3
-      - name: Commit only imported assets and catalog
-        run: |
-          git add assets/covers catalog.json index.html README.md
-          if git diff --cached --quiet; then
-            echo "No changes"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Import authorized year-end covers"
-          git push origin HEAD:main
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          records = json.loads(Path("catalog.json").read_text())
+          assert len(records) == 102
+          missing = [r["year"] for r in records if not r.get("localImage") or not Path(r["localImage"]).is_file()]
+          print(f"Local covers: {len(records)-len(missing)}/102")
+          assert not missing, missing
+          PY
