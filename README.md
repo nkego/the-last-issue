@@ -1,6 +1,16 @@
 # The Last Issue — v0.3 (local-first)
 Независимый каталог последних выпусков The New Yorker за 1925–2026. Статическое приложение для GitHub Pages и Telegram Mini Apps.
 
+## About the Project
+
+The Last Issue is an independent, non-commercial educational project exploring web development, digital archives, and the visual history of The New Yorker.
+
+The project was created for educational and cultural purposes and is not affiliated with or endorsed by The New Yorker or Condé Nast.
+
+Original sources are referenced throughout the application.
+
+For questions, suggestions, or content-related requests, please contact the project maintainer via GitHub: [@nkego](https://github.com/nkego).
+
 ## Запуск
 Откройте index.html в браузере (или запустите в папке `python3 -m http.server 8000` и перейдите на http://localhost:8000). Интернет необходим для загрузки внешних изображений и Telegram SDK; остальная логика работает локально.
 
